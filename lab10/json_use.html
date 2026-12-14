@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JsonUSES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav>
+        <ul>
+            <li><a href="index.html">Json</a></li>
+            <li><a href="json_imp.html">Importants</a></li>
+            <li><a href="json_use.html">Useses</a></li>
+            <li><a href="json_source.html">Sources</a></li>
+        </ul>
+    </nav>
+
+     <div class="section">
+
+                   
+                    <p>JSON is used to store different types of information in an organized structure. It stores data using key-value pair, whre each key describes the information and its value contents
+                        the actual data. It supprots six amin data types: string a "text", Number the "numeric value", Boolen "true or false", Object, Array "list of information", Null an "empty or unknown Value".
+                    </p>
+                <ul>
+                    <li>Json files stores information, developers can create seperate .json files to store infrormation or Json data can be parsed into Javascript objects and stored in variables</li>
+                    <li>Json itself is a data format, not a database or programmin langauge, it can hold text, numbers, boolen values and other objects</li>
+                    <li>It is used for data easier organize, exchange and processthe information</li>  
+                    <li>If json is created in differnt life with .json it need to be called in javascript that play brigdge between .json and .html</li>
+                </ul> 
+                
+                    <script>
+            const employee = {
+                "name": "John",
+                "age": 25
+            };
+
+            document.getElementById("demo").innerHTML =
+            "Output: "+ employee.name + " is " + employee.age;
+            </script>
+
+             <p id="demo"></p>
+            
+                
+     </div>
+
+
+    <footer id="footer">
+        <p> 2026 csit121. All rights reserved.</p>
+    </footer>
+
+
+</body>
+</html>
